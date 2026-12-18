@@ -15,8 +15,11 @@ import net.minecraft.world.level.saveddata.SavedDataType;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.UUID;
 
 /** Saved with the world: which tents exist and where each one was last pitched. */
 public class TentData extends SavedData {
@@ -31,24 +34,35 @@ public class TentData extends SavedData {
 
 	private static final Codec<TentData> CODEC = RecordCodecBuilder.create(instance -> instance.group(
 			Codec.INT.fieldOf("next_id").forGetter(data -> data.nextId),
-			Camp.CODEC.listOf().fieldOf("camps").forGetter(data -> new ArrayList<>(data.camps.values()))
+			Camp.CODEC.listOf().fieldOf("camps").forGetter(data -> new ArrayList<>(data.camps.values())),
+			// Optional so that worlds from version 1.0.0 still load
+			Codec.STRING.listOf().optionalFieldOf("starter_tents", List.of()).forGetter(data -> List.copyOf(data.starterTents))
 	).apply(instance, TentData::new));
 
 	private static final SavedDataType<TentData> TYPE = new SavedDataType<>(NomadTent.id("tents"), TentData::new, CODEC, null);
 
 	private int nextId;
 	private final Map<Integer, Camp> camps = new HashMap<>();
+	private final Set<String> starterTents = new HashSet<>();
 
 	public TentData() {
 	}
 
-	private TentData(int nextId, List<Camp> camps) {
+	private TentData(int nextId, List<Camp> camps, List<String> starterTents) {
 		this.nextId = nextId;
 		for (Camp camp : camps) this.camps.put(camp.id(), camp);
+		this.starterTents.addAll(starterTents);
 	}
 
 	public static TentData get(MinecraftServer server) {
 		return server.getDataStorage().computeIfAbsent(TYPE);
+	}
+
+	/** True the first time it is called for a player in this world. */
+	public boolean claimStarterTent(UUID player) {
+		if (!starterTents.add(player.toString())) return false;
+		setDirty();
+		return true;
 	}
 
 	public int nextId() {

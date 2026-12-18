@@ -6,5 +6,21 @@
   "block.nomadtent.tent_exit": "Tent Exit",
   "message.nomadtent.no_nesting": "You can't pitch a tent inside a tent",
   "message.nomadtent.no_room": "A tent needs a clear 2x2x2 space",
-  "message.nomadtent.no_dimension": "The tent dimension is missing from this world"
+  "message.nomadtent.no_dimension": "The tent dimension is missing from this world",
+  "block.nomadtent.white_tent": "White Nomad's Tent",
+  "block.nomadtent.orange_tent": "Orange Nomad's Tent",
+  "block.nomadtent.magenta_tent": "Magenta Nomad's Tent",
+  "block.nomadtent.light_blue_tent": "Light Blue Nomad's Tent",
+  "block.nomadtent.yellow_tent": "Yellow Nomad's Tent",
+  "block.nomadtent.lime_tent": "Lime Nomad's Tent",
+  "block.nomadtent.pink_tent": "Pink Nomad's Tent",
+  "block.nomadtent.gray_tent": "Gray Nomad's Tent",
+  "block.nomadtent.light_gray_tent": "Light Gray Nomad's Tent",
+  "block.nomadtent.cyan_tent": "Cyan Nomad's Tent",
+  "block.nomadtent.purple_tent": "Purple Nomad's Tent",
+  "block.nomadtent.blue_tent": "Blue Nomad's Tent",
+  "block.nomadtent.brown_tent": "Brown Nomad's Tent",
+  "block.nomadtent.green_tent": "Green Nomad's Tent",
+  "block.nomadtent.red_tent": "Red Nomad's Tent",
+  "block.nomadtent.black_tent": "Black Nomad's Tent"
 }

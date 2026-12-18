@@ -45,8 +45,17 @@ final class TentRoom {
 		return x >= 1 && x <= WIDTH && y >= 1 && y <= HEIGHT && z >= 1 && z <= LENGTH;
 	}
 
-	/** Builds the shell, or repairs any missing piece of it. Never touches the space players build in. */
-	static void ensureBuilt(ServerLevel level, int id) {
+	/** The color the walls are now, or undyed if the room has not been built yet. */
+	static int currentColor(ServerLevel level, int id) {
+		BlockState wall = level.getBlockState(corner(id).above());
+		return wall.is(NomadTent.TENT_CANVAS) ? wall.getValue(TentCanvasBlock.COLOR) : 0;
+	}
+
+	/**
+	 * Builds the shell, repairs any missing piece of it and repaints it to match the tent's color.
+	 * Never touches the space players build in.
+	 */
+	static void ensureBuilt(ServerLevel level, int id, int color) {
 		BlockPos corner = corner(id);
 
 		for (int x = 0; x <= WIDTH + 1; x++) {
@@ -55,14 +64,14 @@ final class TentRoom {
 					BlockPos pos = corner.offset(x, y, z);
 					if (isInside(id, pos)) continue;
 
-					BlockState wanted = shellAt(x, y, z);
+					BlockState wanted = shellAt(x, y, z, color);
 					if (level.getBlockState(pos) != wanted) level.setBlock(pos, wanted, 3);
 				}
 			}
 		}
 	}
 
-	private static BlockState shellAt(int x, int y, int z) {
+	private static BlockState shellAt(int x, int y, int z, int color) {
 		int middleX = 1 + WIDTH / 2;
 		int middleZ = 1 + LENGTH / 2;
 
@@ -74,6 +83,6 @@ final class TentRoom {
 					.setValue(TentExitBlock.HALF, y == 1 ? DoubleBlockHalf.LOWER : DoubleBlockHalf.UPPER);
 		}
 
-		return NomadTent.TENT_CANVAS.defaultBlockState();
+		return NomadTent.TENT_CANVAS.defaultBlockState().setValue(TentCanvasBlock.COLOR, color);
 	}
 }

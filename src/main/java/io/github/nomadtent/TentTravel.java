@@ -23,7 +23,7 @@ final class TentTravel {
 	private TentTravel() {
 	}
 
-	static void enter(ServerPlayer player, int id) {
+	static void enter(ServerPlayer player, int id, int color) {
 		ServerLevel tents = player.level().getServer().getLevel(NomadTent.TENT_DIMENSION);
 
 		if (tents == null) {
@@ -31,7 +31,7 @@ final class TentTravel {
 			return;
 		}
 
-		TentRoom.ensureBuilt(tents, id);
+		TentRoom.ensureBuilt(tents, id, color);
 		teleport(player, tents, spotInRoom(tents, id), Direction.NORTH.toYRot());
 	}
 
@@ -94,7 +94,7 @@ final class TentTravel {
 			if (TentRoom.isInside(id, player.blockPosition())) continue;
 
 			if (TentData.get(level.getServer()).getCamp(id) != null) {
-				enter(player, id);
+				enter(player, id, TentRoom.currentColor(level, id));
 			} else {
 				leave(player, id);
 			}

@@ -50,8 +50,12 @@ public class TentBlock extends BaseEntityBlock {
 	private static final int SET_EVERYWHERE = 3; // update neighbours + tell clients
 	private static final int REMOVE_QUIETLY = 35; // the same, but without extra drops
 
-	public TentBlock(Properties properties) {
+	/** 0 for undyed, otherwise the position in NomadTent.DYES plus one. */
+	private final int color;
+
+	public TentBlock(int color, Properties properties) {
 		super(properties);
+		this.color = color;
 		registerDefaultState(defaultBlockState().setValue(FACING, Direction.NORTH).setValue(PART, 0));
 	}
 
@@ -224,7 +228,7 @@ public class TentBlock extends BaseEntityBlock {
 		}
 
 		Integer id = tentAt(serverLevel, pos).get(NomadTent.TENT_ID);
-		if (id != null) TentTravel.enter(serverPlayer, id);
+		if (id != null) TentTravel.enter(serverPlayer, id, color);
 		return InteractionResult.SUCCESS;
 	}
 
@@ -245,7 +249,7 @@ public class TentBlock extends BaseEntityBlock {
 			return entity.getTent().copy();
 		}
 
-		return new ItemStack(NomadTent.TENT_ITEM);
+		return new ItemStack(level.getBlockState(pos).getBlock());
 	}
 
 	private void removeTent(ServerLevel level, BlockPos pos, BlockState state, boolean includeThis) {

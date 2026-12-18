@@ -1,7 +1,55 @@
 {
   "variants": {
-    "": {
+    "color=0": {
       "model": "nomadtent:block/tent_canvas"
+    },
+    "color=1": {
+      "model": "nomadtent:block/white_tent_canvas"
+    },
+    "color=2": {
+      "model": "nomadtent:block/orange_tent_canvas"
+    },
+    "color=3": {
+      "model": "nomadtent:block/magenta_tent_canvas"
+    },
+    "color=4": {
+      "model": "nomadtent:block/light_blue_tent_canvas"
+    },
+    "color=5": {
+      "model": "nomadtent:block/yellow_tent_canvas"
+    },
+    "color=6": {
+      "model": "nomadtent:block/lime_tent_canvas"
+    },
+    "color=7": {
+      "model": "nomadtent:block/pink_tent_canvas"
+    },
+    "color=8": {
+      "model": "nomadtent:block/gray_tent_canvas"
+    },
+    "color=9": {
+      "model": "nomadtent:block/light_gray_tent_canvas"
+    },
+    "color=10": {
+      "model": "nomadtent:block/cyan_tent_canvas"
+    },
+    "color=11": {
+      "model": "nomadtent:block/purple_tent_canvas"
+    },
+    "color=12": {
+      "model": "nomadtent:block/blue_tent_canvas"
+    },
+    "color=13": {
+      "model": "nomadtent:block/brown_tent_canvas"
+    },
+    "color=14": {
+      "model": "nomadtent:block/green_tent_canvas"
+    },
+    "color=15": {
+      "model": "nomadtent:block/red_tent_canvas"
+    },
+    "color=16": {
+      "model": "nomadtent:block/black_tent_canvas"
     }
   }
 }

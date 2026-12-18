@@ -1,0 +1,21 @@
+{
+  "values": [
+    "nomadtent:tent",
+    "nomadtent:white_tent",
+    "nomadtent:orange_tent",
+    "nomadtent:magenta_tent",
+    "nomadtent:light_blue_tent",
+    "nomadtent:yellow_tent",
+    "nomadtent:lime_tent",
+    "nomadtent:pink_tent",
+    "nomadtent:gray_tent",
+    "nomadtent:light_gray_tent",
+    "nomadtent:cyan_tent",
+    "nomadtent:purple_tent",
+    "nomadtent:blue_tent",
+    "nomadtent:brown_tent",
+    "nomadtent:green_tent",
+    "nomadtent:red_tent",
+    "nomadtent:black_tent"
+  ]
+}
