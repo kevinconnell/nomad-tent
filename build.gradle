@@ -9,6 +9,10 @@ dependencies {
 }
 
 processResources {
+	// Models, textures and recipes for the 16 dyed tents, bundled so the project stays under
+	// GitHub's limit of 100 files per upload.
+	from(zipTree("dyed-tents.zip"))
+
 	def version = project.version
 	inputs.property "version", version
 

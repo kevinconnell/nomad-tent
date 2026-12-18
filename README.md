@@ -10,6 +10,11 @@ A 2x2x2 tent with a 5x5 room inside, 4 blocks high.
 | Right-click the door flap inside | Go back outside, wherever the tent was last pitched |
 | Sneak + right-click the tent with empty hands, or break it | Pack it up. Everything inside is kept |
 
+## Colors and starter tent
+
+- Craft any tent with any dye to recolor it. Everything inside is kept, and the walls inside change to match the next time you enter.
+- Each player gets one tent the first time they join a world in Survival.
+
 ## Good to know
 
 - Your respawn point stays at your last camp after you pack the tent up. Sleeping in a normal bed outside moves it, as usual, until you next pitch a tent.
@@ -27,7 +32,7 @@ A 2x2x2 tent with a 5x5 room inside, 4 blocks high.
 
 **On your computer:** install JDK 25, then run `./gradlew build` (`gradlew.bat build` on Windows) in this folder.
 
-The jar is `build/libs/nomad-tent-1.0.0.jar` (not the `-sources` one). Put it in your `mods` folder along with
+The jar is `build/libs/nomad-tent-1.1.0.jar` (not the `-sources` one). Put it in your `mods` folder along with
 [Fabric API](https://modrinth.com/mod/fabric-api) for 26.3, using Fabric Loader 0.19.5 or newer. Servers need it too.
 
 ## Changing things
