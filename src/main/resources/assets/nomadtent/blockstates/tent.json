@@ -1,0 +1,103 @@
+{
+  "variants": {
+    "facing=north,part=0": {
+      "model": "nomadtent:block/tent"
+    },
+    "facing=north,part=1": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=north,part=2": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=north,part=3": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=north,part=4": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=north,part=5": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=north,part=6": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=north,part=7": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=0": {
+      "model": "nomadtent:block/tent",
+      "y": 90
+    },
+    "facing=east,part=1": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=2": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=3": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=4": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=5": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=6": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=east,part=7": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=0": {
+      "model": "nomadtent:block/tent",
+      "y": 180
+    },
+    "facing=south,part=1": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=2": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=3": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=4": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=5": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=6": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=south,part=7": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=0": {
+      "model": "nomadtent:block/tent",
+      "y": 270
+    },
+    "facing=west,part=1": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=2": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=3": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=4": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=5": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=6": {
+      "model": "nomadtent:block/tent_empty"
+    },
+    "facing=west,part=7": {
+      "model": "nomadtent:block/tent_empty"
+    }
+  }
+}

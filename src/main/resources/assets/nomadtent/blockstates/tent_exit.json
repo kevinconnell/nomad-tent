@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "nomadtent:block/tent_exit_upper"
+    },
+    "half=lower": {
+      "model": "nomadtent:block/tent_exit_lower"
+    }
+  }
+}

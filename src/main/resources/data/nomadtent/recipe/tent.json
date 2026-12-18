@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "#minecraft:wool",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    " W ",
+    "WTW",
+    "S S"
+  ],
+  "result": {
+    "id": "nomadtent:tent"
+  }
+}

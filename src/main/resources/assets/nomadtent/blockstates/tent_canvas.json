@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "nomadtent:block/tent_canvas"
+    }
+  }
+}

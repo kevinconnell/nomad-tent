@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "nomadtent",
+  "version": "${version}",
+  "name": "Nomad's Tent",
+  "description": "A 2x2x2 tent that is bigger on the inside. Live in it, pack it up, and respawn wherever you last pitched it.",
+  "authors": [],
+  "license": "CC0-1.0",
+  "icon": "assets/nomadtent/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.nomadtent.NomadTent"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

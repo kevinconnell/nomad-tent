@@ -1,0 +1,9 @@
+{
+  "values": [
+    "nomadtent:tent",
+    "nomadtent:tent_canvas",
+    "nomadtent:tent_floor",
+    "nomadtent:tent_lamp",
+    "nomadtent:tent_exit"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "nomadtent:block/tent_exit_upper"
+  }
+}

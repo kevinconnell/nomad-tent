@@ -1,0 +1,10 @@
+{
+  "block.nomadtent.tent": "Nomad's Tent",
+  "block.nomadtent.tent_canvas": "Tent Canvas",
+  "block.nomadtent.tent_floor": "Tent Floor",
+  "block.nomadtent.tent_lamp": "Tent Lamp",
+  "block.nomadtent.tent_exit": "Tent Exit",
+  "message.nomadtent.no_nesting": "You can't pitch a tent inside a tent",
+  "message.nomadtent.no_room": "A tent needs a clear 2x2x2 space",
+  "message.nomadtent.no_dimension": "The tent dimension is missing from this world"
+}
